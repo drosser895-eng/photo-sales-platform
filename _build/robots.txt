@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drosser895-eng.github.io/photo-sales-platform/sitemap.xml
